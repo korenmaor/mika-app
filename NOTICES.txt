@@ -1,0 +1,28 @@
+Mika is made by Connect Simply Speak Ltd.
+
+Mika hears and speaks on this computer with the help of work that other
+people have shared. With thanks:
+
+  Hearing English     Parakeet TDT 0.6b v2, by NVIDIA.
+                      Licence: Creative Commons Attribution 4.0 (CC BY 4.0).
+                      Used in the ONNX form prepared by the sherpa-onnx project.
+
+  Hearing Hebrew      Zipformer2 streaming Hebrew model, by ivrit.ai.
+                      Licence: Creative Commons Attribution 4.0 (CC BY 4.0).
+
+  Telling the two     Whisper (tiny), by OpenAI. Licence: MIT.
+  languages apart
+
+  Noticing speech     Silero VAD, by the Silero team. Licence: MIT.
+
+  Mika's voice        Kokoro v0.19, by hexgrad. Licence: Apache 2.0.
+                      Its own licence and notes are in the "voice" folder.
+
+  Running the models  sherpa-onnx, by the k2-fsa project. Licence: Apache 2.0.
+                      ONNX Runtime, by Microsoft. Licence: MIT.
+
+  The app's frame     Electron, by the OpenJS Foundation and contributors.
+                      Licence: MIT. Its notices are beside this file.
+
+The models are used as their authors published them; nothing in them was changed.
+CC BY 4.0: https://creativecommons.org/licenses/by/4.0/
